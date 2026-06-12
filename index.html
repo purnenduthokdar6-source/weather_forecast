@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌦 Weather Forecast</h1>
+
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter City Name"
+                onkeypress="if(event.key==='Enter') searchCity()">
+
+            <button onclick="searchCity()">Search</button>
+        </div>
+
+        <div class="weather-card">
+
+            <h2 id="cityName">Loading...</h2>
+
+            <div class="sun">☀️</div>
+
+            <h1 id="temp">--°C</h1>
+
+            <p id="condition">Loading...</p>
+
+            <p>Humidity: <span id="humidity">--%</span></p>
+
+            <p>Wind Speed: <span id="wind">-- km/h</span></p>
+
+        </div>
+
+        <h2>5-Day Forecast</h2>
+
+        <div id="forecast" class="forecast"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
